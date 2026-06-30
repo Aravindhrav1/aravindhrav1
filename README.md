@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Aravindh 👋
 
-<!--
-**Aravindhrav1/aravindhrav1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst with experience in Power BI, SQL, Excel and stakeholder-focused reporting.
 
-Here are some ideas to get you started:
+## Skills
+- Power BI
+- SQL
+- Excel
+- Python
+- Power Query
+- DAX
+- Data Modelling
+- Data Visualisation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Project
+📊 HR Analytics Dashboard
+- Workforce Analytics
+- Attrition Analysis
+- Performance Insights
+- Employee Engagement
+
+GitHub Portfolio:
+https://github.com/Aravindhrav1/HR-Analytics-PowerBI-Dashboard
+
+LinkedIn:
+https://www.linkedin.com/in/aravindh-ravi-4ar
